@@ -45,3 +45,9 @@ effects/  PresetCatalog, PresetImporter, PresetExporter, MediaCatalog, Library (
 ui/       HomeScreen, EditorScreen, EditorState (undo/redo), Components, Icons, Theme
 data/     Prefs (favorit, terbaru), UserPresets (preset hasil impor)
 ```
+
+## Build otomatis di GitHub Actions
+Workflow ada di `.github/workflows/build-apk.yml`. Setiap push ke `main`/`master` (atau klik **Run workflow**),
+GitHub membuat APK debug yang sudah ditandatangani debug key dan bisa langsung dipasang.
+Unduh dari **Actions → run terbaru → Artifacts → JaydenMotionStudio-APK**.
+Push tag `v1.0` dan seterusnya untuk otomatis membuat halaman **Releases** berisi APK.

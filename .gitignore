@@ -4,3 +4,7 @@ build/
 *.iml
 .idea/
 *.apk
+
+__pycache__/
+*.pyc
+dist/

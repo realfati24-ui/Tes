@@ -5,7 +5,7 @@ import org.json.JSONObject
 
 data class MediaItem(val id: String, val name: String, val group: String, val duration: Float = 0f)
 
-/** Katalog LUT, stiker, overlay, bingkai, efek suara. Data: assets/catalog/*.json. */
+/** Katalog LUT, stiker, overlay, bingkai, efek suara. Data: file JSON di folder assets/catalog. */
 object MediaCatalog {
     private val cache = HashMap<String, List<MediaItem>>()
 

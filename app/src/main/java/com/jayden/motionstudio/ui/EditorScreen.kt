@@ -383,11 +383,7 @@ fun EditorScreen(initial: ImageSource, onBack: () -> Unit) {
                 notice?.let { Banner(it, Color(0xF01B2F4E), null) }
             }
             val selC = editor.selectedItem
-            AnimatedVisibility(
-                visible = selC != null && controlsOpen, modifier = Modifier.align(Alignment.BottomCenter),
-                enter = slideInVertically(tween(300)) { it } + fadeIn(tween(300)),
-                exit = slideOutVertically(tween(220)) { it } + fadeOut(tween(200))
-            ) {
+            SlideVisibility(selC != null && controlsOpen, Modifier.align(Alignment.BottomCenter)) {
             selC?.let { sel ->
                 Column(Modifier.fillMaxWidth().padding(10.dp).clip(RoundedCornerShape(18.dp)).background(Color(0xEA0F1320)).padding(horizontal = 14.dp, vertical = 8.dp)) {
                     val opacity = sel.kind == StackItem.Kind.STICKER || sel.kind == StackItem.Kind.FRAME || sel.kind == StackItem.Kind.OVERLAY
@@ -552,4 +548,15 @@ fun EditorScreen(initial: ImageSource, onBack: () -> Unit) {
             confirmButton = { TextButton(onClick = { importReport = null }) { Text("OK", color = C.Cyan) } }
         )
     }
+}
+
+
+/** Dipanggil dari fungsi tanpa receiver supaya tidak bentrok dengan ColumnScope/BoxScope di sekitarnya. */
+@Composable
+private fun SlideVisibility(visible: Boolean, modifier: Modifier, content: @Composable () -> Unit) {
+    AnimatedVisibility(
+        visible = visible, modifier = modifier,
+        enter = slideInVertically(tween(300)) { it } + fadeIn(tween(300)),
+        exit = slideOutVertically(tween(220)) { it } + fadeOut(tween(200))
+    ) { content() }
 }
