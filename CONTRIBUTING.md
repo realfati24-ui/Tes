@@ -1,6 +1,6 @@
-# Contributing to Concat
+# Contributing to VEXMOTION
 
-Thanks for being here. Concat is a video editor that runs entirely on the
+Thanks for being here. VEXMOTION is a video editor that runs entirely on the
 user's machine, and it gets better mostly through people using it hard and
 reporting what broke.
 
@@ -36,7 +36,7 @@ After that, its size decides how it is handled:
   their area comes up, which can take a while. To skip the wait, open an
   issue first and agree the approach there; a large PR that follows such
   an issue is reviewed like a small one.
-- **PRs that take Concat the wrong way are closed**, whatever their size:
+- **PRs that take VEXMOTION the wrong way are closed**, whatever their size:
   lower quality or speed anywhere, a worse design than what is there, a
   feature that does not fit the product, or a new dependency we did not
   ask for. The reason is given in one line.
@@ -97,12 +97,12 @@ around you; the engine avoids cleverness on purpose.
 
 ## Licensing your contribution
 
-Concat is published under **AGPL-3.0-or-later** ([`LICENSE`](LICENSE)) and
+VEXMOTION is published under **AGPL-3.0-or-later** ([`LICENSE`](LICENSE)) and
 also licensed on commercial terms by its owner ([`LICENSING.md`](LICENSING.md)).
 
 Contributions come in under the terms in [`CLA.md`](CLA.md): **you license
 your contribution under the MIT No Attribution licence (MIT-0)**. You keep
-your copyright and can use your own work for anything; Concat's owner, and
+your copyright and can use your own work for anything; VEXMOTION's owner, and
 anyone else, can use it for anything too, commercial terms included, with no
 credit owed.
 
@@ -132,14 +132,14 @@ Use this header as it is, and don't add a copyright line of your own.
 
 If your patch brings in code you did not write, say so in the PR: what it is,
 where it came from, and its licence. It has to be under a permissive licence
-(MIT, BSD, Apache-2.0, zlib, ISC or similar), because Concat's commercial
+(MIT, BSD, Apache-2.0, zlib, ISC or similar), because VEXMOTION's commercial
 builds must be able to carry it too; GPL, AGPL, LGPL and other copyleft code
 cannot be merged. Licence problems are much cheaper to catch before a merge
 than after a release.
 
 ## Trademarks
 
-The code is free to fork. The Concat name and logo are not covered by the AGPL
+The code is free to fork. The VEXMOTION name and logo are not covered by the AGPL
 grant; see [`TRADEMARK.md`](TRADEMARK.md). Forks are welcome; please ship them
 under your own name.
 

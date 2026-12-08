@@ -2,7 +2,7 @@
 
 **Windows releases are not code-signed yet.** Windows shows a SmartScreen
 warning before an unsigned program runs (**More info** › **Run anyway**), and
-where Smart App Control is on, it refuses to run it at all. Once Concat has a
+where Smart App Control is on, it refuses to run it at all. Once VEXMOTION has a
 signing certificate, every Windows release is signed under this policy.
 
 ## What will be signed
@@ -27,9 +27,9 @@ unsigned libraries is still refused.
 - The workflows and build scripts are part of the source and are reviewed like
   any other change.
 
-## What Concat sends over the network
+## What VEXMOTION sends over the network
 
-Concat reaches the network only when you ask it to:
+VEXMOTION reaches the network only when you ask it to:
 
 - **Settings › Version** asks GitHub for the list of releases when you open
   it or press **Check for updates**, and installing one downloads it from
